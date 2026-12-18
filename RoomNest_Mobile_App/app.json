@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "RoomNest",
+    "slug": "roomnest-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f8f6f1"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.roomnest.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.roomnest.mobile"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}

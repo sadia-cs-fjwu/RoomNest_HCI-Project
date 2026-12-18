@@ -1,0 +1,21 @@
+.product-model { overflow: hidden; margin-top: 20px; border: 1px solid var(--color-line); background: #f7f5ef; }
+.product-model-heading { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 0; }
+.product-model-heading > strong { color: var(--color-ink); font-family: var(--font-display); font-size: 15px; font-weight: 500; }
+.product-model-canvas { position: relative; width: 100%; height: clamp(280px, 34vw, 430px); min-height: 280px; background: #f7f5ef; }
+.product-model-canvas model-viewer { position: relative; display: block; width: 100%; height: 100%; --poster-color: #f7f5ef; --progress-bar-color: #93432f; }
+.product-ar-button { position: absolute; right: 16px; bottom: 14px; min-height: 46px; padding: 11px 17px; border: 0; border-radius: 2px; color: white; background: #394236; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.product-ar-button:hover { background: #252b23; }
+.product-model-loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--color-body); background: #f7f5ef; font-size: 12px; }
+.product-model-error { display: grid; height: 100%; place-items: center; margin: 0; padding: 20px; color: #9c2f21; font-size: 13px; text-align: center; }
+.loading-spinner { width: 18px; height: 18px; flex: 0 0 auto; border: 2px solid #d5c9b8; border-top-color: var(--color-accent); border-radius: 50%; animation: loading-spin .8s linear infinite; }
+@keyframes loading-spin { to { transform: rotate(360deg); } }
+.product-model-help, .product-model-fallback { margin: 0; padding: 0 16px 10px; color: var(--color-body); font-size: 11px; }
+.product-model-fallback { padding-bottom: 15px; color: var(--color-muted); }
+.rp-model-viewer { margin-top: 0; }
+.rp-model-viewer .product-model-canvas { height: min(58vw, 560px); min-height: 360px; }
+@media (max-width: 600px) {
+  .product-model-canvas { height: 330px; }
+  .rp-model-viewer .product-model-canvas { height: 58vh; min-height: 320px; }
+  .product-ar-button { right: 10px; bottom: 10px; min-height: 45px; padding: 9px 12px; font-size: 12px; }
+  .product-model-fallback { display: none; }
+}

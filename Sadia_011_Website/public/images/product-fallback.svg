@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-labelledby="title">
+  <title id="title">RoomNest furniture image unavailable</title>
+  <rect width="640" height="560" fill="#f3efe8"/>
+  <path d="M92 434h456" fill="none" stroke="#cfc5b7" stroke-width="8"/>
+  <path d="M164 278c0-22 18-40 40-40h232c22 0 40 18 40 40v112H164V278Z" fill="#d5c9b8"/>
+  <path d="M138 300c0-18 15-33 33-33h20v123h-53V300Zm311-33h20c18 0 33 15 33 33v90h-53V267Z" fill="#9b745e"/>
+  <path d="M186 390v44m268-44v44" fill="none" stroke="#745947" stroke-linecap="round" stroke-width="15"/>
+  <path d="M211 259v-26c0-17 14-31 31-31h156c17 0 31 14 31 31v26" fill="none" stroke="#b49e84" stroke-width="14"/>
+</svg>

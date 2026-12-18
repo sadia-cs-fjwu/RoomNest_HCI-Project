@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #302d29;
+  background: #fffefa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-ink: #302d29;
+  --color-body: #5f5a53;
+  --color-muted: #746d63;
+  --color-accent: #93432f;
+  --color-accent-dark: #713320;
+  --color-accent-soft: #f5ebe5;
+  --color-paper: #fffefa;
+  --color-cream: #f5f1e9;
+  --color-sand: #e9e1d5;
+  --color-line: #e6e1d8;
+  --color-white: #ffffff;
+  --shadow-card: 0 12px 38px rgba(49, 40, 30, 0.08);
+  --font-display: 'Playfair Display', Georgia, serif;
+  --content-width: 1280px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-ink);
+  background: var(--color-paper);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+  min-width: 45px;
+  min-height: 45px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--color-white);
+  background: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 3px solid #713320;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 10px 16px;
+  color: #fff;
+  background: #30362e;
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.image-loading {
+  background: linear-gradient(100deg, #eee9e0 25%, #f8f6f1 42%, #eee9e0 63%);
+  background-size: 300% 100%;
+  animation: image-shimmer 1.3s ease-in-out infinite;
+}
+
+.image-loaded {
+  animation: none;
+}
+
+@keyframes image-shimmer {
+  to { background-position: -150% 0; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
