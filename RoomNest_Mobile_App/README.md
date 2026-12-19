@@ -1,40 +1,60 @@
 # RoomNest Mobile App
 
-A React Native + Expo starter mobile application for the RoomNest furniture shopping project. The app includes a shared visual identity and locally bundled furniture/room images adapted from the supplied RoomNest website project.
+RoomNest is a furniture shopping mobile application developed as part of an HCI Design Project. It provides users with a simple and user-friendly interface to explore furniture, view product details, manage wishlists, and complete a demo shopping experience.
 
-## Screens included
+## Screens Included
+
 1. Home
 2. Categories
-3. Shop / product listing and category filters
+3. Shop
 4. Product Details
 5. Search
 6. Wishlist
-7. Shopping Cart (quantity and remove controls)
-8. Checkout (form validation and demo order confirmation)
-9. Room Preview (room inspiration selector)
+7. Shopping Cart
+8. Checkout
+9. Room Preview
 10. Profile
-11. Login (front-end demo)
-12. Signup (front-end demo)
+11. Login
+12. Signup
 13. Order Success
 
-## Requirements
-- Node.js (LTS recommended)
-- npm
-- Expo Go app on an Android/iOS phone, or Android emulator
+## Key Features
 
-## Run the app
-1. Extract this ZIP.
-2. Open the extracted `roomnest_mobile` folder in VS Code.
-3. Open Terminal in that folder.
+- Browse furniture categories and products.
+- View product details and images.
+- Search for furniture.
+- Add and manage wishlist items.
+- Add, remove, and manage cart items.
+- Complete a demo checkout process.
+- Upload and preview a personal room photo.
+- Explore room inspiration images.
+- User-friendly navigation and interface.
+
+## Technologies Used
+
+- React Native
+- Expo
+- JavaScript
+- React Hooks
+- Expo Image Picker
+
+## Requirements
+
+- Node.js
+- npm
+- Expo Go or Android emulator
+
+## How to Run
+
+1. Extract the project ZIP.
+2. Open the project folder in Visual Studio Code.
+3. Open the terminal.
 4. Run `npm install`.
 5. Run `npx expo start`.
-6. Install/open Expo Go on your phone and scan the QR code (phone and computer should use the same Wi-Fi; if needed run `npx expo start --tunnel`).
+6. Scan the QR code using Expo Go.
 
-## Important project limitations
-This is a functional front-end prototype. Cart and wishlist state are held in memory and reset when the app reloads. Login and signup are demo screens, not connected to a real authentication service or database. Checkout generates a local demo confirmation; no payment is processed. Room Preview currently provides selectable room inspiration images; it does not yet support uploading a personal room photo or placing 3D furniture. These can be developed as later enhancements.
+## Project Information
 
-## Technology
-- React Native
-- Expo SDK 54
-- JavaScript
-- React Hooks and component state
+RoomNest is an interactive front-end prototype developed for academic purposes. It demonstrates furniture shopping workflows, mobile interface design, and user interaction concepts.
+
+Some features use demonstration data and local application state rather than a live backend service.
